@@ -12,8 +12,9 @@ By Author
 
 ## Links near the top
 * Code: https://github.com/IBM/watson-banking-chatbot/
-* Demo: TBD
-* Video: TBD
+* Demo: https://ibm.box.com/s/4yj8bseru7hs2t35enn7979abspd9oly
+* Video: https://ibm.box.com/s/56esr77chsuarzgmuydtn6ulven5r7ld
+* Infographic: https://ibm.box.com/s/lrj3504wro7zvvws6pi6nya33less85m
 
 ## Introduction
 
