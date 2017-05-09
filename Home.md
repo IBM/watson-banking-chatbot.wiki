@@ -58,7 +58,7 @@ These should be technologies, like jupyter notebooks, virtual reality, blockchai
 * [India Stack](https://indiastack.org/): India specific APIs based on Aadhaar, that allows businesses do a paper-less identify verification.
 
 # Blog
-​
+
 ## Quickly create an enterprise ready Digital Assistant with Watson Conversation & Watson Retrieve n Rank​
 Today chatbots have become ubiquitous and in the process have become more of novelty than actually solving a consumer use case or problem. We plan to use the best of potential and right set of products into a chatbot,  to make the usage of a digital assistant important to solve enterprise customer problems.​
 
