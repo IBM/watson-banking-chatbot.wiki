@@ -41,11 +41,9 @@ When the reader has completed this journey, they will understand how to:
 
 * [Watson Retrieve n Rank](https://console.ng.bluemix.net/catalog/services/retrieve-and-rank): Retrieve and Rank can extract relevant information from a dense collection of documents using machine learning. For example a contact center agent can also quickly find answers to improve average call handle times.
 
-* [Watson Conversation](link t): Description
+* [Watson Natural Language Understanding](https://console.ng.bluemix.net/catalog/services/natural-language-understanding): Analyzes text to extract meta-data from content such as concepts, entities, keywords, categories, sentiment, emotion, relations, semantic roles, using natural language understanding.
 
-* [Watson Conversation](link to product): Description
-
-* [Watson Conversation](link to product): Description
+* [Watson Tone Analyzer](https://console.ng.bluemix.net/catalog/services/tone-analyzer): This service uses linguistic analysis to detect & understand communication/conversation tones in written text and then respond to customers appropriately at scale.
 
 ## Featured technologies
 
