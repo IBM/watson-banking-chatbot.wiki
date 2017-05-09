@@ -15,13 +15,19 @@ By Author
 * Demo: TBD
 * Video: TBD
 
-## Intro
+## Introduction
 
-A few sentences that describes why we made this app and think it's useful.
+In this developer journey we will create a Watson Conversation, NLU & RnR based chatbot for multiple domains. that provides users with:
+1) Answers important FAQs queries from the multiple domains such as across business lines of Loans, Account Opening, Market Place & Digital Banking of Banking industry. 
+2) Also the chatbot solves transactional queries such as view transactions, balances, pay utility bills etc.
 
 When the reader has completed this journey, they will understand how to:
 
-* learning objective 1
+1. Create a chatbot with dialogs using Watson Conversation on NodeJS platform
+2. Learn how to best create Retrieve n Rank collection for long tail questions.
+3. Get enhanced natural language capability through NLU API
+4. Understand the Banking domain for creating a chatbot & using Conversation and Retrieve n Rank in sync.
+
 
 ## Flow
 
