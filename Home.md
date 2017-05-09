@@ -51,8 +51,6 @@ When the reader has completed this journey, they will understand how to:
 
 ## Featured technologies
 
-These should be technologies, like jupyter notebooks, virtual reality, blockchain, etc
-
 * [NodeJS](https://nodejs.org/en/): Open Source lightweight Javascript runtime 
 
 * [India Stack](https://indiastack.org/): India specific APIs based on Aadhaar, that allows businesses do a paper-less identify verification.
