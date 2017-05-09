@@ -31,7 +31,7 @@ When the reader has completed this journey, they will understand how to:
 
 ## Flow
 
-![](https://github.com/IBM/watson-banking-chatbot/blob/master/doc/source/images/architecture.png)
+![](https://github.com/IBM/watson-banking-chatbot/blob/master/doc/source/images/Banking-Architecture.png)
 
 1. flow step 1
 
