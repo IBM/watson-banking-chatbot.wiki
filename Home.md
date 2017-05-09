@@ -59,13 +59,14 @@ These should be technologies, like jupyter notebooks, virtual reality, blockchai
 
 # Blog
 ​
-### ## # Quickly create an enterprise ready Digital Assistant with Watson Conversation & Watson Retrieve n Rank​
+## Quickly create an enterprise ready Digital Assistant with Watson Conversation & Watson Retrieve n Rank​
 Today chatbots have become ubiquitous and in the process have become more of novelty than actually solving a consumer use case or problem. We plan to use the best of potential and right set of products into a chatbot,  to make the usage of a digital assistant important to solve enterprise customer problems.​
+
 With our journey, it enables you to create your Conversation workspace and Retrieve n Rank collections consisting of unstructured content to answer queries, and further extend this solution not limiting to Financial industry, but also Telecom and Insurance sectors.​
 ​
 Additionally, this journey can be exposed to enterprise systems for use cases of integrating with an existing CRM database, ERP,  to store, modify and read information — allowing us to make changes for a user and track their activity.​
 ​
-Please try out the entire chatbot at <LINK> Journey which includes code <git link>, simple deployment button & steps , and more on configurations…
+Please try out the entire journey [Digital Assistant]() which includes [git code](https://github.com/IBM/watson-banking-chatbot), simple deployment button & steps , and more on configurations…
 
 # Links
 
