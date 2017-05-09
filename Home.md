@@ -39,9 +39,9 @@ When the reader has completed this journey, they will understand how to:
 
 * [Watson Conversation](https://console.ng.bluemix.net/catalog/services/conversation): Watson Conversation allows you to quickly build, test and deploy a bot or virtual agent across mobile devices, messaging platforms with the help of a visual dialog builder.
 
-* [Watson Retrieve n Rank](): Description
+* [Watson Retrieve n Rank](https://console.ng.bluemix.net/catalog/services/retrieve-and-rank): Retrieve and Rank can extract relevant information from a dense collection of documents using machine learning. For example a contact center agent can also quickly find answers to improve average call handle times.
 
-* [Watson Conversation](link to product): Description
+* [Watson Conversation](link t): Description
 
 * [Watson Conversation](link to product): Description
 
