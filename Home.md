@@ -37,9 +37,15 @@ When the reader has completed this journey, they will understand how to:
 
 ## Included components
 
-These should be IBM "products", like Bluemix services
+* [Watson Conversation](https://console.ng.bluemix.net/catalog/services/conversation): Watson Conversation allows you to quickly build, test and deploy a bot or virtual agent across mobile devices, messaging platforms with the help of a visual dialog builder.
 
-* [Product Name](link to product): Description
+* [Watson Retrieve n Rank](): Description
+
+* [Watson Conversation](link to product): Description
+
+* [Watson Conversation](link to product): Description
+
+* [Watson Conversation](link to product): Description
 
 ## Featured technologies
 
