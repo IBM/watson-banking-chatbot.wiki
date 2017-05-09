@@ -1,8 +1,10 @@
 # Title
 
+Multi - Domain Enterprise Digital Assistant
+
 ## Subtitle
 
-Quick one sentence description that describes the journey
+This application or web app demonstrates an abstraction of a 'Cognitive' Virtual Agent from Banking domain, that uses Watson Conversation and Watson Retrieve n Rank. Below is the code of the Agent & its built on NodeJS runtime.
 
 By Author Name
 
