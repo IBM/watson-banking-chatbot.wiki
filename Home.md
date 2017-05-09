@@ -53,11 +53,12 @@ When the reader has completed this journey, they will understand how to:
 
 These should be technologies, like jupyter notebooks, virtual reality, blockchain, etc
 
-* [Technology Name](link to technology): Description
+* [NodeJS](https://nodejs.org/en/): Open Source lightweight Javascript runtime 
+
+* [India Stack](https://indiastack.org/): India specific APIs based on Aadhaar, that allows businesses do a paper-less identify verification.
 
 # Blog
 
-An entry blog that goes into detail about the journey
 
 # Links
 
