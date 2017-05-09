@@ -64,6 +64,7 @@ Today chatbots have become ubiquitous and in the process have become more of nov
 
 With our journey, it enables you to create your Conversation workspace and Retrieve n Rank collections consisting of unstructured content to answer queries, and further extend this solution not limiting to Financial industry, but also Telecom and Insurance sectors.​
 ​
+
 Additionally, this journey can be exposed to enterprise systems for use cases of integrating with an existing CRM database, ERP,  to store, modify and read information — allowing us to make changes for a user and track their activity.​
 ​
 Please try out the entire journey [Digital Assistant]() which includes [git code](https://github.com/IBM/watson-banking-chatbot), simple deployment button & steps , and more on configurations…
