@@ -33,7 +33,11 @@ When the reader has completed this journey, they will understand how to:
 
 ![](https://github.com/IBM/watson-banking-chatbot/blob/master/doc/source/images/Banking-Architecture.png)
 
-1. flow step 1
+1. The user writes a query about a service to the chatbot​
+2. The orchestrator accepts query, saves the user context & starts a REST call with the Cognitive APIs.​
+3. Depending on the nature of the query (long /Short tail), the answer is provided by either Watson Conversation API or Watson Retrieve and Rank​
+4. Further to answering user queries, the agent can also be connected to Third party APIs such as India Stack(Aadhaar) for authentication required for verifying identify, e-sign, purchases etc. ;language translation APIs for localization.​
+5. Orchestrator can be further exposed to enterprise systems such as CRM, warehouses, ERP etc. for contextual content.​
 
 ## Included components
 
