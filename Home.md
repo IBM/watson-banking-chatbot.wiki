@@ -12,6 +12,8 @@ Cognitive
 
 # Introduction
 
+Built for developers familiar with JavaScript and Node.js that are interested in making a web UI chatbot with cognitive abilities. This journey will make use of the Watson Node.js SDK to include conversation interaction, anger detection, natural language understanding, and answer discovery from a collection of FAQ documents. Built as a fictional financial institution, this app calls out to simple banking services code as an example of how to include external information in a conversation.
+
 # Authors
 
 By Jacob Mathew, Saurav Raiguru and Mark Sturdevant
