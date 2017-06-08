@@ -4,7 +4,7 @@ Create a "cognitive" banking chatbot
 
 # Short Description
 
-Create a banking chatbot with conversation, FAQ answer discovery, anger detection and natural language understanding.
+Create a banking chatbot with conversation, natural language understanding, anger detection and answer discovery from FAQ documents.
 
 # Offering Type
 
