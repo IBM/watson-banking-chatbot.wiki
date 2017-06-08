@@ -24,7 +24,7 @@ By Jacob Mathew, Saurav Raiguru and Mark Sturdevant
 
 # Demo
 
-N/A
+* N/A
 
 # Video
 
@@ -69,5 +69,5 @@ When the reader has completed this journey, they will understand how to:
 
 # Links
 
-* Video: https://ibm.box.com/s/56esr77chsuarzgmuydtn6ulven5r7ld
-* Infographic: https://ibm.box.com/s/lrj3504wro7zvvws6pi6nya33less85m
+* N/A
+
