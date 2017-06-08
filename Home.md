@@ -1,34 +1,47 @@
-# Create a "cognitive" banking chatbot
+# Short Name
 
-## Build a configurable, banking-ready chatbot
+Create a "cognitive" banking chatbot
 
-This application demonstrates an abstraction of a 'Cognitive' Virtual Agent for Banking. It makes use of Watson Conversation, Watson Natural Language Understanding and Watson Rank & Retrieve (R&R). It is built using the NodeJS runtime.
+# Short Description
 
-By Jacob Mathew & Saurav Raiguru
+Create a banking chatbot with conversation, FAQ answer discovery, anger detection and natural language understanding.
 
-## Links near the top
-* Code: https://github.com/IBM/watson-banking-chatbot/
-* Demo: https://ibm.box.com/s/4yj8bseru7hs2t35enn7979abspd9oly
-* Video: https://ibm.box.com/s/56esr77chsuarzgmuydtn6ulven5r7ld
-* Infographic: https://ibm.box.com/s/lrj3504wro7zvvws6pi6nya33less85m
+# Offering Type
 
-## Introduction
+Cognitive
 
-In this developer journey we will create a Watson Conversation, Watson Natural Language Understanding and Watson Rank & Retrieve (R&R) based chatbot for multiple domains. The chatbot provides the user with:
+# Introduction
 
-1. Answers to common banking questions about loans, accounts, and digital banking.
-2. The ability to complete various actions related to transactions, balances, and paying bills.
+# Authors
+
+By Jacob Mathew, Saurav Raiguru and Mark Sturdevant
+
+# Code
+
+* https://github.com/IBM/watson-banking-chatbot
+
+# Demo
+
+N/A
+
+# Video
+
+* TODO
+
+# Overview
+
+In this developer journey, we will create a chatbot using Node.js and Watson Conversation. The Conversation flow will be enhanced by using Natural Language Understanding to identify entities and using Tone Analyzer to detect customer emotions. For FAQs, a call to the Discovery service will use passage retrieval to pull answers from a collection of documents.
 
 When the reader has completed this journey, they will understand how to:
 
-1. Create a chatbot using Watson Conversation, written in NodeJS
-2. Create a Retrieve & Rank collection for questions
-3. Add enhanced natural language understanding to the chatbot
-4. Use open APIs and libraries that interact with the banking domain
+ * Create a chatbot that converses via a web UI using Watson Conversation and Node.js
+ * Use Watson Discovery with passage retrieval to find answers in FAQ documents
+ * Use Watson Tone Analyzer to detect emotion in a conversation
+ * Identify entities with Watson Natural Language Understanding
 
-## Flow
+# Flow
 
-![](https://github.com/IBM/watson-banking-chatbot/blob/master/doc/source/images/architecture.png)
+![](https://github.com/IBM/watson-banking-chatbot/blob/master/doc/source/images/wbc-arch.png)
 
 1. The user writes a query about a service to the chatbot​
 2. The orchestrator accepts query, saves the user context & starts a REST call with the Cognitive APIs.​
@@ -52,17 +65,13 @@ When the reader has completed this journey, they will understand how to:
 
 # Blog
 
-## Quickly create an enterprise ready Digital Assistant with Watson Conversation & Watson Retrieve n Rank​
-Today, chatbots have become ubiquitous and in the process have become more of novelty than actually solving a consumer use case or problem. We plan to use the best of potential and right set of products into a chatbot, to make the usage of a digital assistant important to solve enterprise customer problems.​
-
-With our journey, it enables you to create your Conversation workspace and Retrieve & Rank collections consisting of unstructured content to answer queries, and further extend this solution not limiting to Financial industry, but also Telecom and Insurance sectors.​
-​
-Additionally, this journey can be exposed to enterprise systems for use cases of integrating with an existing CRM database, ERP, to store, modify and read information — allowing us to make changes for a user and track their activity.​
-​
-Please try out the entire journey [Digital Assistant]() which includes [git code](https://github.com/IBM/watson-banking-chatbot), simple deployment button & steps, and more on configurations.
+* N/A
 
 # Links
 
 * [NodeJS](https://nodejs.org/en/): Open Source lightweight Javascript runtime 
-
 * [India Stack](https://indiastack.org/): India specific APIs based on Aadhaar, that allows businesses do a paper-less identify verification.
+* Code: https://github.com/IBM/watson-banking-chatbot/
+* Demo: https://ibm.box.com/s/4yj8bseru7hs2t35enn7979abspd9oly
+* Video: https://ibm.box.com/s/56esr77chsuarzgmuydtn6ulven5r7ld
+* Infographic: https://ibm.box.com/s/lrj3504wro7zvvws6pi6nya33less85m
