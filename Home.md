@@ -45,11 +45,15 @@ When the reader has completed this journey, they will understand how to:
 
 ![](https://github.com/IBM/watson-banking-chatbot/blob/master/doc/source/images/wbc-arch.png)
 
-1. The user writes a query about a service to the chatbot​
-2. The orchestrator accepts query, saves the user context & starts a REST call with the Cognitive APIs.​
-3. Depending on the nature of the query (long /Short tail), the answer is provided by either Watson Conversation API or Watson Retrieve and Rank​
-4. Further to answering user queries, the agent can also be connected to Third party APIs such as India Stack (Aadhaar) for authentication required for verifying identify, e-sign, purchases etc. ;language translation APIs for localization.​
-5. Orchestrator can be further exposed to enterprise systems such as CRM, warehouses, ERP etc. for contextual content.​
+1. The FAQ documents are added to the Discovery collection.
+2. The user interacts with a chatbot via the app UI.
+3. User input is processed with Tone Analyzer to detect anger. An anger score is added to the context.
+4. User input is processed with Natural Language Understanding (NLU). The context is enriched with NLU-detected entities and keywords (e.g., a location).
+5. The input and enriched context is sent to Conversation. Conversation recognizes intent, entities and dialog paths. It responds with a reply and/or action.
+6. Optionally, a requested action is performed by the app. This may include one of the following:
+   * Lookup additional information from bank services to append to the reply
+   * Use Discovery to reply with an answer from the FAQ documents
+
 
 # Included components
 
