@@ -1,6 +1,6 @@
 # Short Name
 
-Create a "cognitive" banking chatbot
+Create a cognitive banking chatbot
 
 # Short Description
 
