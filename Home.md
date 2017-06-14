@@ -28,7 +28,7 @@ By Jacob Mathew, Saurav Raiguru and Mark Sturdevant
 
 # Video
 
-* TODO
+* https://www.youtube.com/watch?v=Jxi7U7VOMYg
 
 # Overview
 
@@ -43,7 +43,7 @@ When the reader has completed this journey, they will understand how to:
 
 # Flow
 
-![](https://github.com/IBM/watson-banking-chatbot/blob/master/doc/source/images/wbc-arch.png)
+![](https://github.com/IBM/watson-banking-chatbot/blob/master/doc/source/images/architecture.png)
 
 1. The FAQ documents are added to the Discovery collection.
 2. The user interacts with a chatbot via the app UI.
