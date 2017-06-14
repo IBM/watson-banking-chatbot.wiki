@@ -73,5 +73,7 @@ When the reader has completed this journey, they will understand how to:
 
 # Links
 
-* N/A
+* [Overview of the IBM Watson Conversation service](https://www.ibm.com/watson/developercloud/doc/conversation/index.html): Create an application that understands natural-language input and use machine learning to respond to customers in a way that simulates a conversation between humans.
+
+* [Overview of the IBM Watson Discovery service](https://www.ibm.com/watson/developercloud/discovery.html): Extract value from unstructured data by converting, normalizing, enriching it.
 
