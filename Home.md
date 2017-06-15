@@ -69,7 +69,7 @@ When the reader has completed this journey, they will understand how to:
 
 # Blog
 
-* N/A
+* https://developer.ibm.com/code/?p=16409&preview=true
 
 # Links
 
